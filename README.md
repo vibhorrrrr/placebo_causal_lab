@@ -146,6 +146,13 @@ This framework is particularly useful when:
 * Controlled experiments cannot be run
 * Interventions roll out non uniformly
 * Strategic decisions depend on historical data
+---
+
+## Results
+
+The results can be viewed by clicking the below link or directly accessing the `/RESULTS.md` file.
+
+-> **[View results](./RESULTS.md)**
 
 ---
 
